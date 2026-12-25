@@ -1,0 +1,6 @@
+{
+  "name": "PITCH AND ANALYSIS",
+  "description": "AI-powered smart cricket bowling analysis with interactive pitch map, line and length tracking, accuracy heatmaps, bowler statistics, and coaching insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
